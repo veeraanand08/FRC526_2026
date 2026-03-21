@@ -5,9 +5,21 @@
     "data": {
       "commands": [
         {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
+          }
+        },
+        {
           "type": "path",
           "data": {
             "pathName": "Right Cycle 1"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
           }
         },
         {
@@ -49,9 +61,21 @@
           }
         },
         {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
+          }
+        },
+        {
           "type": "path",
           "data": {
             "pathName": "Right Cycle 2"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
           }
         },
         {
