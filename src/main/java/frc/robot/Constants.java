@@ -177,8 +177,8 @@ public final class Constants
   public static final class VisionConstants
   {
     // Camera names, must match names configured on coprocessor
-    public static final String CAMERA_0_NAME = "Camera_Left";
-    public static final String CAMERA_1_NAME = "Camera_Right";
+    public static final String CAMERA_0_NAME = "limelight-left";
+    public static final String CAMERA_1_NAME = "limelight-right";
 
     // Robot to camera transforms
     // (Not used by Limelight, configure in web UI instead)
