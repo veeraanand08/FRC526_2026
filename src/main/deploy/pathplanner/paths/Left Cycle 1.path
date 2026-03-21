@@ -88,7 +88,13 @@
     {
       "name": "toggleIntake",
       "waypointRelativePos": 0.15,
-      "endWaypointRelativePos": 2.6,
+      "endWaypointRelativePos": null,
+      "command": null
+    },
+    {
+      "name": "toggleIntake",
+      "waypointRelativePos": 2.920547945205491,
+      "endWaypointRelativePos": null,
       "command": null
     }
   ],
