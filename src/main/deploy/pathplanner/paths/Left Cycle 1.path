@@ -84,20 +84,7 @@
   ],
   "constraintZones": [],
   "pointTowardsZones": [],
-  "eventMarkers": [
-    {
-      "name": "toggleIntake",
-      "waypointRelativePos": 0.15,
-      "endWaypointRelativePos": null,
-      "command": null
-    },
-    {
-      "name": "toggleIntake",
-      "waypointRelativePos": 2.920547945205491,
-      "endWaypointRelativePos": null,
-      "command": null
-    }
-  ],
+  "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 2.5,
     "maxAcceleration": 2.5,
