@@ -267,12 +267,12 @@ public class RobotContainer {
   }
 
   private void configureAutoCommands() {
-    NamedCommands.registerCommand("toggleIntake", intakeSubsystem.agitateCommand());
+    NamedCommands.registerCommand("toggleIntake", intakeSubsystem.toggleIntakeCommand());
     NamedCommands.registerCommand("autoAlign", new AutoAlignOnce(swerveSubsystem, Target.HUB));
     NamedCommands.registerCommand("shoot", new ShooterCommand(shooterSubsystem, feederSubsystem, false));
     NamedCommands.registerCommand("agitate", intakeSubsystem.agitateCommand());
 
-    new EventTrigger("toggleIntake").onTrue(intakeSubsystem.intakeCommand());
+    //new EventTrigger("toggleIntake").onTrue(intakeSubsystem.toggleIntakeCommand());
   }
 
   /**
