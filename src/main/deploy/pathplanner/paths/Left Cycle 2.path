@@ -8,52 +8,36 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 1.4893309420094847,
-        "y": 5.192032423829853
+        "x": 1.541943212067435,
+        "y": 6.244152617568766
       },
       "isLocked": false,
       "linkedName": null
     },
     {
       "anchor": {
-        "x": 0.8442113095238093,
-        "y": 6.344955357142858
+        "x": 0.857870452528837,
+        "y": 5.962475598935225
       },
       "prevControl": {
-        "x": 1.4695236252713482,
-        "y": 6.763809087986497
+        "x": 0.1255102040751236,
+        "y": 5.9302839396673175
       },
       "nextControl": {
-        "x": 0.5955425085095517,
-        "y": 6.178389223026785
+        "x": 1.1076292852232872,
+        "y": 5.973454009161922
       },
       "isLocked": false,
       "linkedName": null
     },
     {
       "anchor": {
-        "x": 0.8442113095238093,
-        "y": 5.026845238095238
+        "x": 1.9765306122448978,
+        "y": 5.745181898846495
       },
       "prevControl": {
-        "x": 0.5550444820661138,
-        "y": 5.29206144930986
-      },
-      "nextControl": {
-        "x": 1.4616911336533016,
-        "y": 4.460508978514932
-      },
-      "isLocked": false,
-      "linkedName": null
-    },
-    {
-      "anchor": {
-        "x": 2.737,
-        "y": 5.334
-      },
-      "prevControl": {
-        "x": 2.1486275041820675,
-        "y": 5.219110138346011
+        "x": 1.465546583850931,
+        "y": 6.100028393966283
       },
       "nextControl": null,
       "isLocked": false,
@@ -62,8 +46,12 @@
   ],
   "rotationTargets": [
     {
-      "waypointRelativePos": 0.9166666666666673,
-      "rotationDegrees": -140.0
+      "waypointRelativePos": 0.4190981432360741,
+      "rotationDegrees": 180.0
+    },
+    {
+      "waypointRelativePos": 1.6100795755968176,
+      "rotationDegrees": 180.0
     }
   ],
   "constraintZones": [],
@@ -79,13 +67,13 @@
   },
   "goalEndState": {
     "velocity": 0.0,
-    "rotation": -36.04606089420368
+    "rotation": -36.046
   },
   "reversed": false,
   "folder": null,
   "idealStartingState": {
-    "velocity": 1.0,
-    "rotation": -2.4115116830480936
+    "velocity": 0.0,
+    "rotation": 0.0
   },
   "useDefaultConstraints": true
 }
