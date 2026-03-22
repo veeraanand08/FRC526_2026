@@ -68,7 +68,6 @@ public class Shooter extends SubsystemBase {
   public boolean hasSpunUp() {
     return inputs.leaderCurrentRPM > desiredRPM - 100;
   }
-
   public void stop() {
     io.stop();
     desiredRPM = 0;

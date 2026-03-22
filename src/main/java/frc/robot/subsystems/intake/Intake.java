@@ -177,11 +177,17 @@ public class Intake extends SubsystemBase {
    *
    * @return a command to reverse the intake
    */
-  public Command reverseIntakeCommand() {
+  public Command reverseIntakeCommand(Command feederReverse) {
     // Inline construction of command goes here.
     return startEnd(
-      () -> setRollerReversed(true), 
-      () -> setRollerReversed(false)
+      () -> {
+        setRollerReversed(true);
+        feederReverse.initialize();
+      }, 
+      () -> {
+        setRollerReversed(false);
+        feederReverse.end(false);
+      }
     );
   }
 

@@ -223,7 +223,7 @@ public class RobotContainer {
     Command shootDefaultSpeed = new ShooterFallback(shooterSubsystem, feederSubsystem);
     Command AHHH_INDEXER_STUCK_PLEASE_HELP_ME = feederSubsystem.reverse();
     Command holdIntake = intakeSubsystem.intakeCommand();
-    Command reverseIntake = intakeSubsystem.reverseIntakeCommand();
+    Command reverseIntake = intakeSubsystem.reverseIntakeCommand(AHHH_INDEXER_STUCK_PLEASE_HELP_ME);
     Command agitateIntake = intakeSubsystem.agitateCommand();
     Command resetIntake = intakeSubsystem.resetIntakeCommand();
 
