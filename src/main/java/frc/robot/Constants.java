@@ -150,7 +150,7 @@ public final class Constants
     public static final double PIVOT_ROT_TO_DEG_ABS = 360 / PIVOT_CHAIN_GEAR_RATIO;
     public static final double PIVOT_RPM_TO_DEG_PER_SEC = (360.0/60.0) / PIVOT_GEAR_RATIO;
     public static final double PIVOT_STALL_VELOCITY = 0.5;
-    public static final double PIVOT_P = 0.01;
+    public static final double PIVOT_P = 0.0125;
     public static final double PIVOT_I = 0;
     public static final double PIVOT_D = 0;
     public static final double PIVOT_FF_S = 0.15;
@@ -165,10 +165,10 @@ public final class Constants
     
     // setpoints, in degrees
     public static final double PIVOT_RAISED_ANGLE = 0;
-    public static final double PIVOT_ENGAGED_ANGLE = 120; // lowered
-    public static final double PIVOT_AGITATION_UPPER_ANGLE  = 40; //where the upper bound starts
+    public static final double PIVOT_ENGAGED_ANGLE = 125; // lowered
+    public static final double PIVOT_AGITATION_UPPER_ANGLE  = 30; //where the upper bound starts
     public static final double PIVOT_AGITATION_UPPER_ANGLE_MIN = 25; // where the upper bound ends
-    public static final double PIVOT_AGITATION_LOWER_ANGLE  = 105;
+    public static final double PIVOT_AGITATION_LOWER_ANGLE  = 90;
     public static final double PIVOT_UPPER_AGITATION_DECAY_TIME = 12.0; // time it takes to decay in seconds
 
     public static final double AGITATION_PERIOD = 4; // Period is in seconds
@@ -177,8 +177,8 @@ public final class Constants
   public static final class VisionConstants
   {
     // Camera names, must match names configured on coprocessor
-    public static final String CAMERA_0_NAME = "Camera_Left";
-    public static final String CAMERA_1_NAME = "Camera_Right";
+    public static final String CAMERA_0_NAME = "limelight-left";
+    public static final String CAMERA_1_NAME = "limelight-right";
 
     // Robot to camera transforms
     // (Not used by Limelight, configure in web UI instead)
@@ -202,13 +202,13 @@ public final class Constants
                             Units.degreesToRadians(-150.0))); // yaw
 
     // Basic filtering thresholds
-    public static final LoggedNetworkNumber MAX_AMBIGUITY = new LoggedNetworkNumber("/Tuning/Vision/Max Ambiguity", 0.3);
-    public static final LoggedNetworkNumber MAX_Z_ERROR = new LoggedNetworkNumber("/Tuning/Vision/Max Z Error", 0.75);
+    public static final double MAX_AMBIGUITY = 0.3;
+    public static final double MAX_Z_ERROR = 0.75;
 
     // Standard deviation baselines, for 1-meter distance and 1 tag
     // (Adjusted automatically based on distance and # of tags)
-    public static LoggedNetworkNumber linearStdDevBaseline = new LoggedNetworkNumber("/Tuning/Vision/linearStdDevBaseline", 0.02); // Meters
-    public static LoggedNetworkNumber angularStdDevBaseline = new LoggedNetworkNumber("/Tuning/Vision/angularStdDevBaseline", 0.1); // Radians
+    public static double linearStdDevBaseline = 0.02; // Meters
+    public static double angularStdDevBaseline = 0.06; // Radians
 
     // Standard deviation multipliers for each camera
     // (Adjust to trust some cameras more than others)

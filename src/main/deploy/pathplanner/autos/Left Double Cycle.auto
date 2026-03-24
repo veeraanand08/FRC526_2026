@@ -5,9 +5,21 @@
     "data": {
       "commands": [
         {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
+          }
+        },
+        {
           "type": "path",
           "data": {
             "pathName": "Left Cycle 1"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
           }
         },
         {
@@ -33,7 +45,7 @@
                     {
                       "type": "wait",
                       "data": {
-                        "waitTime": 5.0
+                        "waitTime": 4.0
                       }
                     }
                   ]
@@ -46,6 +58,12 @@
                 }
               }
             ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "agitate"
           }
         },
         {

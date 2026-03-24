@@ -55,7 +55,7 @@ public class Shooter extends SubsystemBase {
   }
 
   public void shoot() {
-    setAngularVelocity(ShooterConstants.DISTANCE_TO_RPM.get(distanceToTarget));
+    setAngularVelocity(ShooterConstants.DISTANCE_TO_RPM.get(distanceToTarget*0.94));
   }
 
   public void setAngularVelocity(double rpm) {
@@ -68,7 +68,6 @@ public class Shooter extends SubsystemBase {
   public boolean hasSpunUp() {
     return inputs.leaderCurrentRPM > desiredRPM - 100;
   }
-
   public void stop() {
     io.stop();
     desiredRPM = 0;

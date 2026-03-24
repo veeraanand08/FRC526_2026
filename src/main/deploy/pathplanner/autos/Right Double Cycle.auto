@@ -5,9 +5,21 @@
     "data": {
       "commands": [
         {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
+          }
+        },
+        {
           "type": "path",
           "data": {
-            "pathName": "Right Cycle 1"
+            "pathName": "Right Cycle 3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
           }
         },
         {
@@ -21,7 +33,7 @@
           "data": {
             "commands": [
               {
-                "type": "sequential",
+                "type": "race",
                 "data": {
                   "commands": [
                     {
@@ -33,7 +45,7 @@
                     {
                       "type": "wait",
                       "data": {
-                        "waitTime": 5.0
+                        "waitTime": 7.5
                       }
                     }
                   ]
@@ -49,9 +61,27 @@
           }
         },
         {
+          "type": "named",
+          "data": {
+            "name": "agitate"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
+          }
+        },
+        {
           "type": "path",
           "data": {
-            "pathName": "Right Cycle 2"
+            "pathName": "Right Cycle 4"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "toggleIntake"
           }
         },
         {
